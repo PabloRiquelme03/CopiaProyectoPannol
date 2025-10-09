@@ -1,0 +1,44 @@
+body {
+    display: flex;
+    justify-content: center; /* Centra horizontalmente */
+    align-items: center; /* Centra verticalmente */
+    height: 100vh; /* Asegura que el contenedor ocupe toda la altura de la pantalla */
+    margin: 0; /* Elimina el margen por defecto */
+}
+
+.center-container {
+    display: flex; /* Usar Flexbox dentro del contenedor */
+    flex-direction: column; /* Alinear elementos en columna */
+    justify-content: center; /* Centrar verticalmente los elementos */
+    align-items: center; /* Centrar horizontalmente los elementos */
+    background-color: rgba(239, 240, 244, 0.85); /* Fondo claro con opacidad */
+    height: 300px;
+    width: 320px;
+    padding: 20px;
+    text-align: center;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.2); /* Caja de sombra suavizada */
+}
+
+button {
+    background-color: rgb(65, 95, 157); /* Color principal */
+    color: rgb(239, 240, 244); /* Texto en color claro */
+    cursor: pointer;
+    border: 0;
+    border-radius: 4px;
+    font-weight: 600;
+    margin: 15px;
+    width: 200px;
+    padding: 10px 0;
+    box-shadow: 0 0 10px rgba(35, 59, 110, 0.3); /* Sombra más suave */
+    transition: background-color 0.3s ease;
+} 
+
+button:hover {
+    background-color: rgba(35, 59, 110, 0.7); /* Color de acento */
+}
+
+a, a:visited {
+    text-decoration: none;
+    color: rgb(255, 255, 255); /* Color principal */
+}

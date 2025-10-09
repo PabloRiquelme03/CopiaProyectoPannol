@@ -1,0 +1,45 @@
+.profile-icon {
+    margin-left: auto;
+    padding: 10px;
+}
+
+.profile-icon img {
+    width: 40px;
+    border-radius: 50%;
+}
+
+.add-product {
+    display: flex; /* Habilita Flexbox */
+    justify-content: flex-end; /* Alinea los elementos al final (derecha) */
+    align-items: center; 
+    text-align: right; 
+    padding: 10px;
+}
+
+.agregarSolicitud {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: rgb(65, 95, 157);
+    color: rgb(239, 240, 244);
+    border: none;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(35, 59, 110, 0.3);
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.agregarSolicitud:hover {
+    background-color: rgb(35, 59, 110);
+    transform: translateY(-2px);
+}
+
+.agregarSolicitud:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 5px rgba(35, 59, 110, 0.3);
+}
+

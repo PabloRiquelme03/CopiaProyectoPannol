@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../Styles/style.css">
+    <link rel="stylesheet" href="../Styles/formularioCrear.css">
+    <title>Creacion de usuario</title>
+    
+</head>
+<body>
+    <div class="preview-message">
+        <p><b>VISTA PREVIA. USUARIOS:</b> SUPERADMIN,COORDINADOR</p>
+    </div>
+    <div class="FormularioCrear">
+        <a href="./admUsuarios.html" class="go-back">Volver</a>
+        <div class="TituloCreacionUsuario">
+            <h1>Creacion de Usuario</h1>
+        </div>
+        <form>
+            <label for="Nombre">Nombre</label> <br>
+            <input type="text" name="Nombre" id="Nombre" required placeholder="Ingresa el nombre del usuario"><br>
+            
+            <label for="Rut">Rut</label>  <br>
+            <input type="text" name="Rut" id="Rut" required placeholder="Ingresa el RUT del usuario"> <br>
+            
+            <label for="Correo">Correo</label>  <br>
+            <input type="email" name="Correo" id="Correo" required placeholder="Ingresa el correo del usuario"> <br>
+            
+            <label for="Rol">Rol</label> <br>
+            <select name="Opciones" > <br>
+                <option value="Persona 1">Alumno/Profesor</option>
+                <option value="Persona 2">Coordinador</option>
+                <option value="Persona 3">Pannolero</option>
+                <option value="Persona 4">Administrador</option> 
+            </select> <br>
+            
+            <label for="Estado">Estado</label> <br>
+            <select name="Estado" id="Estado">
+                <option value="Estado 1">Estado 1</option>
+                <option value="Estado 2">Estado 2</option>
+                <option value="Estado 3">Estado 3</option>
+                <option value="Estado 4">Estado 4</option>
+            </select> <br> <br>
+            <div class="btn-submit"">
+                <input type="submit" value="Crear Usuario" class="btn-crear">
+            </div>
+        </form>
+    </div> 
+
+</body>
+</html>

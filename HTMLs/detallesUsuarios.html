@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalles de usuario</title>
+    <link rel="stylesheet" href="../Styles/style.css">
+    <link rel="stylesheet" href="../Styles/detallesUsuarios.css">
+</head>
+<body>
+<div class="preview-message">
+    <p><b>VISTA PREVIA. USUARIOS:</b> SUPERADMIN,COODRINADOR</p>
+</div>
+<nav>
+    <input type="checkbox" id="menu-toggle">
+    <label for="menu-toggle" class="menu-icon">&#9776;</label>
+    <img class="logo" src="../Recursos/img/logo.png" alt="logo">
+    <div>
+        <h1>Sistema de Pañol</h1>
+        <h2>Detalles Usuario</h2>
+    </div>
+    <ul>
+        <li><a href="./nuevaSolicitud.html">Nueva solicitud</a></li>
+        <li><a href="./mainLogin.html">Cerrar sesión</a></li>
+    </ul>
+    <div class="profile-icon">
+        <a href="./detallesUsuarios.html"><img src="../Recursos/img/perfil.png" alt="Perfil"></a>
+    </div>
+</nav>
+<div class="super-contenedor">
+    <div class="contenedor-principal">
+        <div class="contenedor-formulario">
+            <form class="form-detallesusuario">
+                <label for="Nombre">Nombre</label><br>
+                <input type="text" value="Juanito Pedro">
+                <button>
+                    <a href=""> <img src="../Recursos/img/editar.png" alt="Editar" style="width: 18px; height:18px;"></a>
+                </button><br>
+                <label for="Rut">Rut</label><br>
+                <input type="text" value="20.784.333.7">
+                <button>
+                    <a href=""> <img src="../Recursos/img/editar.png" alt="Editar" style="width: 18px; height:18px;"></a>
+                </button><br>
+                <label for="Correo">Correo</label><br>
+                <input type="email" value="juanpedro@gmail.com">
+                <button>
+                    <a href=""> <img src="../Recursos/img/editar.png" alt="Editar" style="width: 18px; height:18px;"></a>
+                </button><br><br>
+                <label for="Rol">Rol</label><br>
+                <select name="Rol">
+                    <option value="Panolero">Panolero</option>
+                    <option value="Administrador">Administrador</option>
+                    <option value="Coordinador">Coordinador</option>
+                    <option value="Usuario">Usuario</option>
+                </select><br>
+                <label for="Estado">Estado</label>
+                <select name="Estado" id="Estado">
+                    <option value="Estado 1">Estado 1</option>
+                    <option value="Estado 2">Estado 2</option>
+                    <option value="Estado 3">Estado 3</option>
+                    <option value="Estado 4">Estado 4</option>
+                </select><br><br>
+                <button class="buttonbaja">Dar De Baja</button>
+            </form>
+        </div>
+        <div class="contenedor-solicitudes">
+            <div class="contenedor-tabla">
+                <div class="titulo-tabla">
+                    <h3>Préstamos Activos</h3>
+                    <div class="imagen-editar">
+                        <a href=""><img src="../Recursos/img/editar.png" alt="Editar" style="width: 35px;height: 35px;"></a>
+                    </div>
+
+                </div>
+                <div class="contenedor-scroll">
+                    <div class="tabla">
+                        <table>
+                            <thead>
+                            <tr>
+                                <th>Imagen</th>
+                                <th>ID</th>
+                                <th>Item</th>
+                                <th>Fecha emisión</th>
+                                <th>Fecha vencimiento</th>
+                                <th>Estado</th>
+                            </tr>
+                            </thead>
+                            <tbody>
+                            <tr>
+                                <td><img src="../Recursos/img/Placeholder-150x100.svg" alt="Imagen Producto" ></td>
+                                <td>123456</td>
+                                <td>Lorem ipsum dolor sit amet consectetur adipisicing elit.</td>
+                                <td>01/01/0001</td>
+                                <td>02/01/0001</td>
+                                <td>Solicitado</td>
+                            </tr>
+                            <tr>
+                                <td><img src="../Recursos/img/Placeholder-150x100.svg" alt="Imagen Producto"></td>
+                                <td>123456</td>
+                                <td>Lorem ipsum dolor sit amet consectetur adipisicing elit.</td>
+                                <td>01/01/0001</td>
+                                <td>02/01/0001</td>
+                                <td>Solicitado</td>
+                            </tr>
+                            <tr>
+                                <td><img src="../Recursos/img/Placeholder-150x100.svg" alt="Imagen Producto"></td>
+                                <td>123456</td>
+                                <td>Lorem ipsum dolor sit amet consectetur adipisicing elit.</td>
+                                <td>01/01/0001</td>
+                                <td>02/01/0001</td>
+                                <td>Solicitado</td>
+                            </tr>
+                            <tr>
+                                <td><img src="../Recursos/img/Placeholder-150x100.svg" alt="Imagen Producto"></td>
+                                <td>123456</td>
+                                <td>Lorem ipsum dolor sit amet consectetur adipisicing elit.</td>
+                                <td>01/01/0001</td>
+                                <td>02/01/0001</td>
+                                <td>Solicitado</td>
+                            </tr>
+                            <tr>
+                                <td><img src="../Recursos/img/Placeholder-150x100.svg" alt="Imagen Producto"></td>
+                                <td>123456</td>
+                                <td>Lorem ipsum dolor sit amet consectetur adipisicing elit.</td>
+                                <td>01/01/0001</td>
+                                <td>02/01/0001</td>
+                                <td>Solicitado</td>
+                            </tr>
+                            <tr>
+                                <td><img src="../Recursos/img/Placeholder-150x100.svg" alt="Imagen Producto"></td>
+                                <td>123456</td>
+                                <td>Lorem ipsum dolor sit amet consectetur adipisicing elit.</td>
+                                <td>01/01/0001</td>
+                                <td>02/01/0001</td>
+                                <td>LAST</td>
+                            </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+            <div class="contenedor-tabla">
+                <div class="titulo-tabla">
+                    <h3>Préstamos Activos</h3>
+                    <div class="imagen-editar">
+                        <a href=""><img src="../Recursos/img/editar.png" alt="Editar" style="width: 35px;height: 35px;"></a>
+                    </div>
+
+                </div>
+                <div class="contenedor-scroll">
+                    <div class="tabla">
+                        <table>
+                            <thead>
+                            <tr>
+                                <th>Imagen</th>
+                                <th>ID</th>
+                                <th>Item</th>
+                                <th>Fecha emisión</th>
+                                <th>Fecha vencimiento</th>
+                                <th>Estado</th>
+                            </tr>
+                            </thead>
+                            <tbody>
+                            <tr>
+                                <td><img src="../Recursos/img/Placeholder-150x100.svg" alt="Imagen Producto" ></td>
+                                <td>123456</td>
+                                <td>Lorem ipsum dolor sit amet consectetur adipisicing elit.</td>
+                                <td>01/01/0001</td>
+                                <td>02/01/0001</td>
+                                <td>Solicitado</td>
+                            </tr>
+                            <tr>
+                                <td><img src="../Recursos/img/Placeholder-150x100.svg" alt="Imagen Producto"></td>
+                                <td>123456</td>
+                                <td>Lorem ipsum dolor sit amet consectetur adipisicing elit.</td>
+                                <td>01/01/0001</td>
+                                <td>02/01/0001</td>
+                                <td>Solicitado</td>
+                            </tr>
+                            <tr>
+                                <td><img src="../Recursos/img/Placeholder-150x100.svg" alt="Imagen Producto"></td>
+                                <td>123456</td>
+                                <td>Lorem ipsum dolor sit amet consectetur adipisicing elit.</td>
+                                <td>01/01/0001</td>
+                                <td>02/01/0001</td>
+                                <td>Solicitado</td>
+                            </tr>
+                            <tr>
+                                <td><img src="../Recursos/img/Placeholder-150x100.svg" alt="Imagen Producto"></td>
+                                <td>123456</td>
+                                <td>Lorem ipsum dolor sit amet consectetur adipisicing elit.</td>
+                                <td>01/01/0001</td>
+                                <td>02/01/0001</td>
+                                <td>Solicitado</td>
+                            </tr>
+                            <tr>
+                                <td><img src="../Recursos/img/Placeholder-150x100.svg" alt="Imagen Producto"></td>
+                                <td>123456</td>
+                                <td>Lorem ipsum dolor sit amet consectetur adipisicing elit.</td>
+                                <td>01/01/0001</td>
+                                <td>02/01/0001</td>
+                                <td>Solicitado</td>
+                            </tr>
+                            <tr>
+                                <td><img src="../Recursos/img/Placeholder-150x100.svg" alt="Imagen Producto"></td>
+                                <td>123456</td>
+                                <td>Lorem ipsum dolor sit amet consectetur adipisicing elit.</td>
+                                <td>01/01/0001</td>
+                                <td>02/01/0001</td>
+                                <td>LAST</td>
+                            </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

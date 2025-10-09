@@ -1,0 +1,86 @@
+/*Div buscador*/
+/* Buscador */
+.buscador {
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--color-secondary);
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.buscador h2 {
+    color: var(--color-accent);
+}
+
+.buscador .search {
+    padding: 8px 12px;
+    border: 1px solid var(--color-primary);
+    border-radius: 4px;
+    margin-right: 10px;
+}
+
+.buscador .btnsearch {
+    padding: 8px 16px;
+    border: none;
+    background-color: var(--color-primary);
+    color: var(--color-background);
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+}
+
+.buscador .btnsearch:hover {
+    background-color: var(--color-accent);
+}
+
+.profile-icon {
+    margin-left: auto;
+    padding: 10px;
+}
+
+.profile-icon img {
+    width: 40px;
+    border-radius: 50%;
+}
+
+.add-product {
+    display: flex; /* Habilita Flexbox */
+    justify-content: flex-end; /* Alinea los elementos al final (derecha) */
+    align-items: center; 
+    text-align: right; 
+    padding: 10px;
+}
+
+.agregarSolicitud {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: rgb(65, 95, 157);
+    color: rgb(239, 240, 244);
+    border: none;
+    font-size: 24px;
+    font-weight: bold;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(35, 59, 110, 0.3);
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.agregarSolicitud:hover {
+    background-color: rgb(35, 59, 110);
+    transform: translateY(-2px);
+}
+
+.agregarSolicitud:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 5px rgba(35, 59, 110, 0.3);
+}
+
+/* nuevo codigo para nav bar */
+
+

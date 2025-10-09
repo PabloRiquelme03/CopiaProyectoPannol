@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../Styles/style.css">
+    <link rel="stylesheet" href="../Styles/formularioCrear.css">
+    <title>Creación de producto</title>
+</head>
+<body>
+    <div class="preview-message">
+        <p><b>VISTA PREVIA. USUARIOS:</b> SUPERADMIN, COORDINADOR</p>
+    </div>
+    <div class="FormularioCrear">
+        <a href="./admInventario.html" class="go-back">Volver</a>
+        <div class="TituloCreacionUsuario">
+            <h1>Crear producto</h1>
+        </div>
+        <form>
+            <label for="Nombre">Nombre</label>
+            <input type="text" name="Nombre" id="Nombre" required placeholder="Ingresa el nombre del producto">
+
+            <label for="Stock">Stock</label>
+            <input type="text" name="Stock" id="Stock" required placeholder="Ingresa el stock del producto">
+            
+            <label for="file">Subir imagen del producto</label>
+            <input type="file" id="file" required class="subirimagen"> <br><br><br>
+        
+            <div class="btn-submit">
+                <input type="submit" value="Crear Producto" class="btn-crear">
+            </div>
+        </form>
+    </div> 
+</body>
+</html>

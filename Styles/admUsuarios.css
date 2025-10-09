@@ -1,0 +1,74 @@
+/* Contenedor de la tabla */
+.contenedor-tabla {
+    position: relative;
+    top: 95px;
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: var(--color-background);
+    border-radius: 8px;
+    box-shadow: 0 4px 10px #0000001a;
+}
+
+.contenedor-tabla a, .contenedor-tabla a:visited {
+    color: var(--color-accent);
+}
+
+/* Buscador */
+.buscador {
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--color-secondary);
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.buscador h2 {
+    color: var(--color-accent);
+}
+
+.buscador .search {
+    padding: 8px 12px;
+    border: 1px solid var(--color-primary);
+    border-radius: 4px;
+    margin-right: 10px;
+}
+
+.buscador .btnsearch {
+    padding: 8px 16px;
+    border: none;
+    background-color: var(--color-primary);
+    color: var(--color-background);
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.3s ease;
+}
+
+.buscador .btnsearch:hover {
+    background-color: var(--color-accent);
+}
+
+
+/* Botón de solicitud */
+.btn-link {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.btn-crear {
+    padding: 10px 20px;
+    background-color: var(--color-primary);
+    color: var(--color-background) !important;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+.btn-crear:hover {
+    background-color: var(--color-accent);
+}
